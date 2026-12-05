@@ -1,6 +1,6 @@
 # Lucas Guesser's Personal Website
 
-[![Author: lucasguesser](./badge/author_lucasguesser.svg)](https://lucasguesserts.github.io)
+[![Author: lucasguesser](./badge/author_lucasguesser.svg)](https://lucasguesser.eu)
 [![License: GPL v3](./badge/license-gplv3.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Conventional Commits](./badge/conventional_commits_v100.svg)](https://conventionalcommits.org)
 

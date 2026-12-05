@@ -1,6 +1,6 @@
 # Configuration for the website
 
-base_url = "https://lucasguesserts.github.io"
+base_url = "https://lucasguesser.eu"
 title = "/home/lucasguesser"
 description = "Lucas Guesser's personal website"
 author = "Lucas Guesser"
