@@ -1,6 +1,6 @@
 # Configuration for the website
 
-base_url = "https://lucasguesserts.github.io"
+base_url = "https://lucasguesser.eu"
 title = "/home/lucasguesser"
 description = "Lucas Guesser's personal website"
 author = "Lucas Guesser"
@@ -47,7 +47,7 @@ projects_path = "projects/_index.md"
 skin = "blue"
 
 # Website source code
-remote_repository_url = "https://github.com/lucasguesserts/lucasguesserts.github.io"
+remote_repository_url = "https://github.com/lucasguesserts/lucasguesser.eu"
 remote_repository_git_platform = "auto"
 remote_repository_branch = "trunk"
 show_remote_changes = false

@@ -1,6 +1,6 @@
 # Lucas Guesser's Personal Website
 
-[![Author: lucasguesser](./badge/author_lucasguesser.svg)](https://lucasguesserts.github.io)
+[![Author: lucasguesser](./badge/author_lucasguesser.svg)](https://lucasguesser.eu)
 [![License: GPL v3](./badge/license-gplv3.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Conventional Commits](./badge/conventional_commits_v100.svg)](https://conventionalcommits.org)
 
@@ -16,7 +16,7 @@ Welcome to my personal website's repository! This is where I showcase my project
 2. Clone the repository:
 
    ```bash
-   git clone git@github.com:lucasguesserts/lucasguesserts.github.io.git website
+   git clone git@github.com:lucasguesserts/lucasguesser.eu.git website
    cd website
    ```
 
